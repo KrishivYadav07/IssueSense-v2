@@ -1,0 +1,7 @@
+Text,Model,Accuracy %,Macro F1,Train sec
+text_with_tags,Logistic Regression,87.59,0.768,4.21
+text_with_tags,Multinomial NB,81.33,0.484,2.11
+text_with_tags,Linear SVM,88.41,0.77,2.85
+text_no_tags,Logistic Regression,87.59,0.771,4.14
+text_no_tags,Multinomial NB,81.13,0.483,1.75
+text_no_tags,Linear SVM,88.1,0.768,1.91
